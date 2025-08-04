@@ -1,0 +1,31 @@
+.node{
+  font: 12px/1.2 sans-serif;
+  text-align:center;
+  color:#fff;
+  position:relative;
+  user-select:none;
+}
+/* ---------- классы – овал ---------- */
+.class-node{
+  background:#4682b4;
+  border-radius:50%;
+  padding:18px 22px;
+}
+/* ---------- объектные свойства – ромб ---------- */
+.obj-node{
+  width:0; height:0;
+  border:55px solid transparent;        /* ромб-контур */
+  border-bottom:0;
+  transform:translateY(28px) rotate(45deg);
+}
+.obj-node > span{
+  position:absolute; top:50%; left:50%;
+  transform:rotate(-45deg) translate(-50%, -50%);
+  width:110px; color:#000;
+}
+/* ---------- дата-свойства ---------- */
+.data-node{
+  background:#7fbf7f;
+  border-radius:8px;
+  padding:6px 18px;
+}

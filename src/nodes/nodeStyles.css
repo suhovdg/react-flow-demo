@@ -1,0 +1,10 @@
+.node       { font: 12px/1.2 sans-serif; padding: 4px 12px; color:#fff;
+              min-width: 80px; text-align:center }
+.class-node { background:#4682b4; border-radius:50%; }      /* овал */
+.obj-node   { background:#ffbf00; width:0; height:0;        /* ромб */
+              border:40px solid transparent;
+              border-bottom:0;
+              transform:translateY(20px) rotate(45deg); }
+.obj-node > span { display:block; transform:rotate(-45deg) translate(-50%,-50%);
+                   color:#000; position:absolute; top:50%; left:50%; }
+.data-node  { background:#7fbf7f; border-radius:8px; }
